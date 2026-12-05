@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bn"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fashion Ghor. Shop</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@600;800&display=swap">
+<style>
+:root{--red:#e10600;--ink:#141414;--muted:#6a6a6a;--card:#f5f4f3;--line:#e6e4e2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Hind Siliguri",system-ui,sans-serif;line-height:1.55;background:#fff}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:800 17px Poppins,sans-serif}.brand b{color:var(--red)}.brand img{width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
+.btn{display:inline-flex;justify-content:center;border-radius:999px;padding:11px 20px;font-weight:700;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+.btn.red{background:var(--red);border-color:var(--red)}.btn.ghost{background:none;color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hero{display:grid;gap:28px;padding:34px 0 44px;align-items:center}
+.hero h1{font:800 clamp(38px,9vw,72px)/1.05 Poppins,"Hind Siliguri",sans-serif;margin:0 0 14px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;background:var(--red);color:#fff;padding:0 .18em;border-radius:6px;white-space:nowrap}
+.hero p{font-size:18px;color:var(--muted);margin:0 0 22px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{border-radius:28px;overflow:hidden;background:var(--card);max-width:420px;justify-self:center;width:100%}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.perks{background:var(--ink);color:#fff}
+.perks .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding-top:20px;padding-bottom:20px;font-weight:600}
+.perks i{font-style:normal;color:var(--red);margin-right:8px}
+h2{font:800 clamp(26px,5vw,38px) Poppins,"Hind Siliguri",sans-serif;margin:0 0 6px}
+.sec{padding:48px 0 12px}.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+.card div{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{margin:0;font-size:16px;line-height:1.3}.card small{color:var(--muted)}
+.card .price{font-weight:700;color:var(--red)}
+.card .btn{margin-top:auto;padding:9px 12px;font-size:14px}
+.empty{grid-column:1/-1;color:var(--muted);padding:24px 0}
+.steps{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;border:1px solid var(--line);border-radius:16px;padding:16px}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block}
+.final{margin-top:48px;background:var(--red);color:#fff;text-align:center;padding:44px 18px}
+.final h2{margin-bottom:16px}.final .btn{background:#fff;color:var(--ink);border-color:#fff}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:22px}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr}.grid{grid-template-columns:repeat(4,1fr)}.perks .wrap{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="logo.png" alt="">Fashion<b>Ghor</b></a>
+<a class="btn red" href="#products">প্রোডাক্ট দেখুন</a></div></header>
+<main id="top">
+<section class="wrap hero"><div>
+<h1>ট্রেন্ডি ফ্যাশন, <em>সাধ্যের</em> দামে</h1>
+<p>শার্ট, পোলো আর জ্যাকেট – সবই প্রিমিয়াম কোয়ালিটিতে। পছন্দ করুন, মেসেজ দিন, ঘরে বসেই পেয়ে যান।</p>
+<div class="cta"><a class="btn red" data-order="আমি Fashion Ghor. Shop থেকে অর্ডার করতে চাই">অর্ডার করুন</a><a class="btn ghost" data-fb>ফেসবুক পেজ</a></div></div>
+<div class="frame"><img src="hero.jpg" alt="লং স্লিভ পোলো"></div></section>
+<section class="perks"><div class="wrap"><div><i>★</i>প্রিমিয়াম ফ্যাশন</div><div><i>✈</i>ফ্রি ডেলিভারি</div><div><i>৳</i>সাশ্রয়ী দাম</div><div><i>✓</i>কোয়ালিটি প্রোডাক্ট</div></div></section>
+<section class="wrap sec" id="products"><h2>আমাদের কালেকশন</h2>
+<p class="sub">পছন্দের প্রোডাক্টে ট্যাপ করে সরাসরি অর্ডার করুন।</p>
+<div class="grid" id="grid"><p class="empty">লোড হচ্ছে…</p></div></section>
+<section class="wrap sec"><h2>অর্ডার করবেন যেভাবে</h2><p class="sub">তিনটা সহজ ধাপ।</p>
+<ol class="steps"><li><span><b>প্রোডাক্ট বাছুন</b>পছন্দের শার্ট, পোলো বা জ্যাকেট নির্বাচন করুন।</span></li>
+<li><span><b>মেসেজ দিন</b>অর্ডার বাটনে ট্যাপ করে নাম, ঠিকানা ও সাইজ জানান।</span></li>
+<li><span><b>ঘরে বসে নিন</b>প্রোডাক্ট হাতে পেয়ে মূল্য পরিশোধ করুন।</span></li></ol></section>
+<section class="final"><h2>আজই আপনার স্টাইল বেছে নিন</h2><a class="btn" data-fb>ফেসবুক পেজে যান</a></section>
+</main>
+<footer>© Fashion Ghor. Shop</footer>
+<script type="module">
+import { db, WHATSAPP, FB_URL } from "./firebase-config.js";
+import { collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const wa = t => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t);
+function wire(root){
+  root.querySelectorAll("[data-order]").forEach(a=>{a.href=wa(a.dataset.order);a.target="_blank";a.rel="noopener"});
+  root.querySelectorAll("[data-fb]").forEach(a=>{a.href=FB_URL;a.target="_blank";a.rel="noopener"});
+}
+wire(document);
+const g = document.getElementById("grid");
+try{
+  const snap = await getDocs(query(collection(db,"products"), orderBy("createdAt","desc")));
+  g.textContent = "";
+  snap.forEach(d=>{
+    const p = d.data(); if(p.visible === false) return;
+    const a = document.createElement("article"); a.className = "card";
+    a.innerHTML = '<img alt=""><div><h3></h3><small></small><span class="price"></span><a class="btn red">অর্ডার করুন</a></div>';
+    const img = a.querySelector("img"); img.src = p.img || "logo.png"; img.alt = p.name;
+    a.querySelector("h3").textContent = p.name;
+    a.querySelector("small").textContent = p.desc || "";
+    a.querySelector(".price").textContent = p.price ? "৳ " + p.price : "দাম মেসেজে জানান";
+    a.querySelector("a").dataset.order = "আমি \u201C" + p.name + "\u201D অর্ডার করতে চাই";
+    g.appendChild(a);
+  });
+  if(!g.children.length) g.innerHTML = '<p class="empty">শীঘ্রই নতুন প্রোডাক্ট আসছে।</p>';
+  wire(g);
+}catch(e){ g.innerHTML = '<p class="empty">প্রোডাক্ট লোড করা যায়নি। পরে আবার চেষ্টা করুন।</p>'; console.error(e); }
+</script>
+</body></html>
